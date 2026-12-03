@@ -1,0 +1,81 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.1.1, pluggy-1.7.0 -- <CONDA_ENVS>/smb-py/bin/python
+rootdir: <JOB_WORKDIR>/SpatialMetabBench
+configfile: pyproject.toml
+plugins: typeguard-4.6.1, fast-array-utils-1.3.1, platformdirs-4.14.8, zarr-3.1.6
+collecting ... collected 64 items
+
+tests/test_reproduce_canonical.py::test_section_level[Compass] PASSED    [  1%]
+tests/test_reproduce_canonical.py::test_section_level[scFEA] PASSED      [  3%]
+tests/test_reproduce_canonical.py::test_section_level[METAFlux] PASSED   [  4%]
+tests/test_reproduce_canonical.py::test_section_level[scCellFie] PASSED  [  6%]
+tests/test_reproduce_canonical.py::test_section_level[MEBOCOST] PASSED   [  7%]
+tests/test_reproduce_canonical.py::test_section_level[MGFEA] PASSED      [  9%]
+tests/test_reproduce_canonical.py::test_section_level[GAZE] PASSED       [ 10%]
+tests/test_reproduce_canonical.py::test_metabolite_level[Compass] PASSED [ 12%]
+tests/test_reproduce_canonical.py::test_metabolite_level[scFEA] PASSED   [ 14%]
+tests/test_reproduce_canonical.py::test_metabolite_level[METAFlux] PASSED [ 15%]
+tests/test_reproduce_canonical.py::test_metabolite_level[scCellFie] PASSED [ 17%]
+tests/test_reproduce_canonical.py::test_metabolite_level[MEBOCOST] PASSED [ 18%]
+tests/test_reproduce_canonical.py::test_metabolite_level[MGFEA] PASSED   [ 20%]
+tests/test_reproduce_canonical.py::test_metabolite_level[GAZE] PASSED    [ 21%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[Compass] PASSED [ 23%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[scFEA] PASSED [ 25%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[METAFlux] PASSED [ 26%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[scCellFie] PASSED [ 28%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[MEBOCOST] PASSED [ 29%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[MGFEA] PASSED [ 31%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[GAZE] PASSED [ 32%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[Compass] PASSED [ 34%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[scFEA] PASSED [ 35%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[METAFlux] PASSED [ 37%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[scCellFie] PASSED [ 39%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[MEBOCOST] PASSED [ 40%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[MGFEA] PASSED [ 42%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[GAZE] PASSED [ 43%]
+tests/test_reproduce_canonical.py::test_tost[Compass] PASSED             [ 45%]
+tests/test_reproduce_canonical.py::test_tost[scFEA] PASSED               [ 46%]
+tests/test_reproduce_canonical.py::test_tost[METAFlux] PASSED            [ 48%]
+tests/test_reproduce_canonical.py::test_tost[scCellFie] PASSED           [ 50%]
+tests/test_reproduce_canonical.py::test_tost[MEBOCOST] PASSED            [ 51%]
+tests/test_reproduce_canonical.py::test_tost[MGFEA] PASSED               [ 53%]
+tests/test_reproduce_canonical.py::test_tost[GAZE] PASSED                [ 54%]
+tests/test_reproduce_canonical.py::test_reference_baselines_pooled PASSED [ 56%]
+tests/test_stats_v3.py::test_paired_denominators_and_valid_replicates[Compass] PASSED [ 57%]
+tests/test_stats_v3.py::test_paired_denominators_and_valid_replicates[scFEA] PASSED [ 59%]
+tests/test_stats_v3.py::test_paired_denominators_and_valid_replicates[METAFlux] PASSED [ 60%]
+tests/test_stats_v3.py::test_paired_denominators_and_valid_replicates[scCellFie] PASSED [ 62%]
+tests/test_stats_v3.py::test_paired_denominators_and_valid_replicates[MEBOCOST] PASSED [ 64%]
+tests/test_stats_v3.py::test_paired_denominators_and_valid_replicates[MGFEA] PASSED [ 65%]
+tests/test_stats_v3.py::test_paired_denominators_and_valid_replicates[GAZE] PASSED [ 67%]
+tests/test_stats_v3.py::test_tost_calls_both_rules[Compass] PASSED       [ 68%]
+tests/test_stats_v3.py::test_tost_calls_both_rules[scFEA] PASSED         [ 70%]
+tests/test_stats_v3.py::test_tost_calls_both_rules[METAFlux] PASSED      [ 71%]
+tests/test_stats_v3.py::test_tost_calls_both_rules[scCellFie] PASSED     [ 73%]
+tests/test_stats_v3.py::test_tost_calls_both_rules[MEBOCOST] PASSED      [ 75%]
+tests/test_stats_v3.py::test_tost_calls_both_rules[MGFEA] PASSED         [ 76%]
+tests/test_stats_v3.py::test_tost_calls_both_rules[GAZE] PASSED          [ 78%]
+tests/test_stats_v3.py::test_worst_case_rule_headline PASSED             [ 79%]
+tests/test_stats_v3.py::test_summary_reports_paired_n PASSED             [ 81%]
+tests/test_stats_v3.py::test_leaderboard_paired_n PASSED                 [ 82%]
+tests/test_baselines.py::test_matched_random_sets_identical PASSED       [ 84%]
+tests/test_baselines.py::test_random_set_msr_statistics PASSED           [ 85%]
+tests/test_baselines.py::test_producer_enzymes PASSED                    [ 87%]
+tests/test_baselines.py::test_coordinates_only PASSED                    [ 89%]
+tests/test_baselines.py::test_folds_match_canonical PASSED               [ 90%]
+tests/test_metrics.py::test_vendored_metrics_identical_to_canonical PASSED [ 92%]
+tests/test_metrics.py::test_re_meta_fixed_effect_limit PASSED            [ 93%]
+tests/test_metrics.py::test_bh_monotone_and_bounded PASSED               [ 95%]
+tests/test_metrics.py::test_msr_surrogates_preserve_variance_and_spectrum PASSED [ 96%]
+tests/test_metrics.py::test_msr_null_centred_for_independent_maps PASSED [ 98%]
+tests/test_metrics.py::test_stable_seed_is_canonical PASSED              [100%]
+
+=============================== warnings summary ===============================
+tests/test_reproduce_canonical.py: 7 warnings
+tests/test_stats_v3.py: 8 warnings
+  <CONDA_ENVS>/smb-py/lib/python3.11/site-packages/numpy/lib/_nanfunctions_impl.py:1593: RuntimeWarning: All-NaN slice encountered
+    return fnb._ureduce(a,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: <JOB_WORKDIR>/pytest_mkl_junit.xml -
+================== 64 passed, 15 warnings in 93.62s (0:01:33) ==================

@@ -1,0 +1,13 @@
+16:40:56 [     1s] obs (14816, 10) features (416, 26) blocks ['DESI_human'] {'BC_515_Section_1': 3508, 'BC_515_Section_2': 1926, 'BC_525': 3270, 'BC_823': 1076, 'LC_091': 2141, 'LC_170': 1027, 'LC_276': 1868}
+16:41:17 [    22s] DESI_human targets (14816, 418) expression {'n_spots': 14816, 'n_genes_all': 16594, 'n_genes_universe': 2661, 'nnz': 9980453} random-set features 145
+16:41:37 [    43s] degenerate eigenspaces [{'section_id': 'BC_515_Section_1', 'n': 3508, 'n_degenerate': 2, 'eigenvalues': [-1.0]}, {'section_id': 'BC_515_Section_2', 'n': 1926, 'n_degenerate': 0, 'eigenvalues': []}, {'section_id': 'BC_525', 'n': 3270, 'n_degenerate': 4, 'eigenvalues': [-1.0]}, {'section_id': 'BC_823', 'n': 1076, 'n_degenerate': 6, 'eigenvalues': [-1.0]}, {'section_id': 'LC_091', 'n': 2141, 'n_degenerate': 10, 'eigenvalues': [-1.0]}, {'section_id': 'LC_170', 'n': 1027, 'n_degenerate': 4, 'eigenvalues': [-1.0]}, {'section_id': 'LC_276', 'n': 1868, 'n_degenerate': 13, 'eigenvalues': [-1.0]}]
+16:41:40 [    45s] cube metabolites 416 sections ['BC_515_Section_1', 'BC_525', 'LC_170', 'LC_276']
+16:41:41 [    46s] reference maps written; scCellFie reactions 771 mapped 613 0 metaflux exchange 1611
+16:42:15 [    81s] tool compass pred (14816, 46) exact 182 / 182
+16:42:20 [    86s] tool scfea pred (14816, 7) exact 35 / 35
+16:42:33 [    99s] tool metaflux pred (14816, 36) exact 231 / 231
+16:42:50 [   116s] tool sccellfie pred (14816, 18) exact 112 / 112
+16:42:57 [   123s] tool mebocost pred (14816, 27) exact 175 / 175
+16:43:30 [   155s] tool mgfea pred (14816, 33) exact 217 / 217
+16:43:40 [   165s] tool gaze pred (14816, 35) exact 225 / 225
+16:43:41 [   166s] done; size MB 103.2

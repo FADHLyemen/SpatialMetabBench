@@ -1,0 +1,8 @@
+<JOB_WORKDIR>/pytest_venv.time:	User time (seconds): 127.21
+<JOB_WORKDIR>/pytest_venv.time:	System time (seconds): 4.77
+<JOB_WORKDIR>/pytest_venv.time:	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:25.76
+<JOB_WORKDIR>/pytest_venv.time:	Maximum resident set size (kbytes): 1183532
+<JOB_WORKDIR>/tutorial.time:	User time (seconds): 118.65
+<JOB_WORKDIR>/tutorial.time:	System time (seconds): 4.35
+<JOB_WORKDIR>/tutorial.time:	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:11.06
+<JOB_WORKDIR>/tutorial.time:	Maximum resident set size (kbytes): 1266156

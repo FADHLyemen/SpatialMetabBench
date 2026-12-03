@@ -1,0 +1,14 @@
+.venv/
+dist/
+__pycache__/
+*.egg-info/
+tests/_results/
+tutorial/tutorial_outputs/
+example_bundle/*/*
+!example_bundle/*/bundle.json
+!example_bundle/*/SHA256SUMS
+!example_bundle/*/PROVENANCE.md
+.mkl_testdeps/
+.snakemake/
+hpc/
+*.pyc

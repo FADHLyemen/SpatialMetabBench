@@ -1,0 +1,139 @@
+{
+ "bundle_format": "spatialmetabbench-bundle/1",
+ "bundle_version": "0.1.0",
+ "dataset_id": "desi_visium_godfrey2025",
+ "short_name": "Godfrey 2025 (DESI-MSI + Visium)",
+ "tier": "primary",
+ "blocks": {
+  "DESI_human": {
+   "species": "human",
+   "n_spots": 14816,
+   "n_genes_all": 16594,
+   "n_genes_universe": 2661,
+   "nnz": 9980453
+  }
+ },
+ "sections": [
+  {
+   "section_id": "BC_515_Section_1",
+   "n_spots": 3508,
+   "reg_pass": true,
+   "donor": "BC-1",
+   "block": "DESI_human"
+  },
+  {
+   "section_id": "BC_515_Section_2",
+   "n_spots": 1926,
+   "reg_pass": false,
+   "donor": "BC-1",
+   "block": "DESI_human"
+  },
+  {
+   "section_id": "BC_525",
+   "n_spots": 3270,
+   "reg_pass": true,
+   "donor": "BC-2",
+   "block": "DESI_human"
+  },
+  {
+   "section_id": "BC_823",
+   "n_spots": 1076,
+   "reg_pass": false,
+   "donor": "BC-3",
+   "block": "DESI_human"
+  },
+  {
+   "section_id": "LC_091",
+   "n_spots": 2141,
+   "reg_pass": false,
+   "donor": "LC-1",
+   "block": "DESI_human"
+  },
+  {
+   "section_id": "LC_170",
+   "n_spots": 1027,
+   "reg_pass": true,
+   "donor": "LC-2",
+   "block": "DESI_human"
+  },
+  {
+   "section_id": "LC_276",
+   "n_spots": 1868,
+   "reg_pass": true,
+   "donor": "LC-3",
+   "block": "DESI_human"
+  }
+ ],
+ "benchmark_version": "benchmark-v2.0",
+ "canonical_code_commit_tag": "356b8b8eb680b58ce4d401581d6ed2af8cebe2d4",
+ "canonical_code_commit_head": "b7fd46ffd55e44d98358cf1ae9cd6db24a2ed70d",
+ "harness_unchanged_since_tag": true,
+ "constants": {
+  "seed": 20261122,
+  "n_surrogates": 1000,
+  "n_random_sets": 100,
+  "n_boot": 2000,
+  "min_spots": 200,
+  "min_signal_frac": 0.1,
+  "knn_k": 6,
+  "mkl_threads_tools": 1
+ },
+ "degenerate_eigenspaces": [
+  {
+   "section_id": "BC_515_Section_1",
+   "n": 3508,
+   "n_degenerate": 2,
+   "eigenvalues": [
+    -1.0
+   ]
+  },
+  {
+   "section_id": "BC_515_Section_2",
+   "n": 1926,
+   "n_degenerate": 0,
+   "eigenvalues": []
+  },
+  {
+   "section_id": "BC_525",
+   "n": 3270,
+   "n_degenerate": 4,
+   "eigenvalues": [
+    -1.0
+   ]
+  },
+  {
+   "section_id": "BC_823",
+   "n": 1076,
+   "n_degenerate": 6,
+   "eigenvalues": [
+    -1.0
+   ]
+  },
+  {
+   "section_id": "LC_091",
+   "n": 2141,
+   "n_degenerate": 10,
+   "eigenvalues": [
+    -1.0
+   ]
+  },
+  {
+   "section_id": "LC_170",
+   "n": 1027,
+   "n_degenerate": 4,
+   "eigenvalues": [
+    -1.0
+   ]
+  },
+  {
+   "section_id": "LC_276",
+   "n": 1868,
+   "n_degenerate": 13,
+   "eigenvalues": [
+    -1.0
+   ]
+  }
+ ],
+ "exported": "2026-12-02 16:43:40",
+ "licence": "CC-BY-4.0 (derived data); source data CC0-1.0 (Harvard Dataverse doi:10.7910/DVN/GZFCWC)"
+}

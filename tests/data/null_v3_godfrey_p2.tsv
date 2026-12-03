@@ -1,0 +1,15 @@
+label	dataset	variant	method	P2	n_sig	n_metabolites	n_testable
+POST-HOC	Godfrey	canonical	Compass	0.0	0	26	26
+POST-HOC	Godfrey	canonical	scFEA	0.0	0	5	5
+POST-HOC	Godfrey	canonical	METAFlux	0.0303030303030303	1	33	33
+POST-HOC	Godfrey	canonical	scCellFie	0.0625	1	16	16
+POST-HOC	Godfrey	canonical	MEBOCOST	0.08	2	25	25
+POST-HOC	Godfrey	canonical	MGFEA	0.0	0	31	31
+POST-HOC	Godfrey	canonical	GAZE	0.0	0	32	32
+POST-HOC	Godfrey	c_grf	Compass	0.0	0	26	26
+POST-HOC	Godfrey	c_grf	scFEA	0.0	0	5	5
+POST-HOC	Godfrey	c_grf	METAFlux	0.0303030303030303	1	33	33
+POST-HOC	Godfrey	c_grf	scCellFie	0.125	2	16	16
+POST-HOC	Godfrey	c_grf	MEBOCOST	0.08	2	25	25
+POST-HOC	Godfrey	c_grf	MGFEA	0.0	0	31	31
+POST-HOC	Godfrey	c_grf	GAZE	0.0	0	32	32

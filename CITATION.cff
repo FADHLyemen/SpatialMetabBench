@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use SpatialMetabBench, please cite the benchmark paper and the dataset(s) you evaluate on (see README, 'Citing')."
+title: "SpatialMetabBench: a benchmark of transcriptome-based spatial metabolite prediction against mass-spectrometry imaging"
+version: 0.2.0
+date-released: 2026-12-03
+license: MIT
+type: software
+authors:
+  - family-names: "<Surname1>"
+    given-names: "<Given names 1>"
+    affiliation: "<Affiliation>"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "<Surname2>"
+    given-names: "<Given names 2>"
+    affiliation: "<Affiliation>"
+repository-code: "https://github.com/FADHLyemen/SpatialMetabBench"
+# doi: "<10.5281/zenodo.XXXXXXX>"   # concept DOI minted by Zenodo; add after the first Zenodo-archived release (ZENODO_CHECKLIST.md)
+keywords: [spatial transcriptomics, mass spectrometry imaging, metabolomics, benchmark]
+preferred-citation:
+  type: article
+  title: "<Benchmark manuscript title (v2)>"
+  authors:
+    - family-names: "<Surname1>"
+      given-names: "<Given names 1>"
+  journal: "<Journal>"
+  year: 2026
+  doi: "<10.xxxx/xxxxx>"
+references:
+  - type: article
+    title: "Integrating Ambient Ionization Mass Spectrometry Imaging and Spatial Transcriptomics on the Same Cancer Tissues to Identify RNA-Metabolite Correlations"
+    authors:
+      - family-names: Godfrey
+        given-names: T. M.
+      - name: "et al."
+    journal: "Angewandte Chemie International Edition"
+    volume: 64
+    issue: 24
+    start: e202502028
+    year: 2025
+    doi: "10.1002/anie.202502028"
+  - type: dataset
+    title: "Godfrey et al. DESI-MSI and Visium data (Harvard Dataverse, CC0 1.0)"
+    doi: "10.7910/DVN/GZFCWC"
+  - type: article
+    title: "Human-GEM: a consensus genome-scale metabolic model of Homo sapiens (Human1)"
+    authors:
+      - family-names: Robinson
+        given-names: J. L.
+      - name: "et al."
+    journal: "Science Signaling"
+    volume: 13
+    start: eaaz1482
+    year: 2020
+    doi: "10.1126/scisignal.aaz1482"

@@ -1,0 +1,5 @@
+bundle: example_bundle/desi_visium_godfrey2025
+predictions: predictions          # your prediction files: predictions/<name>.tsv (or .tsv.gz / .parquet)
+results: results
+include_example_tools: true       # also evaluate the 7 benchmarked tools' stored predictions
+baselines: [producer_enzymes, coordinates_only]

@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spatialmetabbench"
+version = "0.2.0"
+description = "Reusable benchmark for transcriptome-based spatial metabolite prediction, scored against mass-spectrometry imaging (benchmark-v2.0 harness)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "SpatialMetabBench authors (see CITATION.cff)"}]
+keywords = ["spatial transcriptomics", "mass spectrometry imaging", "metabolism", "benchmark", "Visium", "MSI"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3", "Topic :: Scientific/Engineering :: Bio-Informatics"]
+# Minimal pinned runtime dependencies (versions of the canonical benchmark-v2.0 environment)
+dependencies = [
+    "numpy==2.4.6",
+    "scipy==1.17.1",
+    "pandas==2.3.3",
+    "pyarrow==25.0.0",
+    "matplotlib==3.11.1",
+]
+
+[project.optional-dependencies]
+adapters = ["anndata==0.12.19"]          # only the scCellFie adapter reads .h5ad
+test = ["pytest==9.1.1"]
+tutorial = ["nbformat==5.10.4", "nbclient==0.10.2", "ipykernel==6.29.5", "nbconvert==7.16.6"]
+
+[project.scripts]
+smb = "spatialmetabbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

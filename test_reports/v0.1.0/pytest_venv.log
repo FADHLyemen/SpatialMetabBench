@@ -1,0 +1,76 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.18, pytest-9.1.1, pluggy-1.7.0 -- <SMB_ROOT>/SpatialMetabBench/.venv/bin/python
+rootdir: <SMB_ROOT>/SpatialMetabBench
+configfile: pyproject.toml
+plugins: zarr-3.1.6, platformdirs-4.14.9
+collecting ... collected 54 items
+
+tests/test_adapters.py::test_adapter_reproduces_canonical[MEBOCOST-*.mebocost_met.tsv.gz] PASSED [  1%]
+tests/test_adapters.py::test_adapter_reproduces_canonical[GAZE-*.gaze_pred.tsv.gz] PASSED [  3%]
+tests/test_adapters.py::test_adapter_reproduces_canonical[METAFlux-metaflux_flux.tsv.gz] PASSED [  5%]
+tests/test_adapters.py::test_generic_hmdb_submission_equals_mebocost PASSED [  7%]
+tests/test_baselines.py::test_matched_random_sets_identical PASSED       [  9%]
+tests/test_baselines.py::test_random_set_msr_statistics PASSED           [ 11%]
+tests/test_baselines.py::test_producer_enzymes PASSED                    [ 12%]
+tests/test_baselines.py::test_coordinates_only PASSED                    [ 14%]
+tests/test_baselines.py::test_folds_match_canonical PASSED               [ 16%]
+tests/test_cli.py::test_cli_evaluate PASSED                              [ 18%]
+tests/test_cli.py::test_cli_info_and_leaderboard PASSED                  [ 20%]
+tests/test_cli.py::test_invalid_submission_rejected PASSED               [ 22%]
+tests/test_metrics.py::test_vendored_metrics_identical_to_canonical PASSED [ 24%]
+tests/test_metrics.py::test_re_meta_fixed_effect_limit PASSED            [ 25%]
+tests/test_metrics.py::test_bh_monotone_and_bounded PASSED               [ 27%]
+tests/test_metrics.py::test_msr_surrogates_preserve_variance_and_spectrum PASSED [ 29%]
+tests/test_metrics.py::test_msr_null_centred_for_independent_maps PASSED [ 31%]
+tests/test_metrics.py::test_stable_seed_is_canonical PASSED              [ 33%]
+tests/test_reproduce_canonical.py::test_section_level[Compass] PASSED    [ 35%]
+tests/test_reproduce_canonical.py::test_section_level[scFEA] PASSED      [ 37%]
+tests/test_reproduce_canonical.py::test_section_level[METAFlux] PASSED   [ 38%]
+tests/test_reproduce_canonical.py::test_section_level[scCellFie] PASSED  [ 40%]
+tests/test_reproduce_canonical.py::test_section_level[MEBOCOST] PASSED   [ 42%]
+tests/test_reproduce_canonical.py::test_section_level[MGFEA] PASSED      [ 44%]
+tests/test_reproduce_canonical.py::test_section_level[GAZE] PASSED       [ 46%]
+tests/test_reproduce_canonical.py::test_metabolite_level[Compass] PASSED [ 48%]
+tests/test_reproduce_canonical.py::test_metabolite_level[scFEA] PASSED   [ 50%]
+tests/test_reproduce_canonical.py::test_metabolite_level[METAFlux] PASSED [ 51%]
+tests/test_reproduce_canonical.py::test_metabolite_level[scCellFie] PASSED [ 53%]
+tests/test_reproduce_canonical.py::test_metabolite_level[MEBOCOST] PASSED [ 55%]
+tests/test_reproduce_canonical.py::test_metabolite_level[MGFEA] PASSED   [ 57%]
+tests/test_reproduce_canonical.py::test_metabolite_level[GAZE] PASSED    [ 59%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[Compass] PASSED [ 61%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[scFEA] PASSED [ 62%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[METAFlux] PASSED [ 64%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[scCellFie] PASSED [ 66%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[MEBOCOST] PASSED [ 68%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[MGFEA] PASSED [ 70%]
+tests/test_reproduce_canonical.py::test_dataset_level_and_endpoints[GAZE] PASSED [ 72%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[Compass] PASSED [ 74%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[scFEA] PASSED [ 75%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[METAFlux] PASSED [ 77%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[scCellFie] PASSED [ 79%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[MEBOCOST] PASSED [ 81%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[MGFEA] PASSED [ 83%]
+tests/test_reproduce_canonical.py::test_random_set_percentile[GAZE] PASSED [ 85%]
+tests/test_reproduce_canonical.py::test_tost[Compass] PASSED             [ 87%]
+tests/test_reproduce_canonical.py::test_tost[scFEA] PASSED               [ 88%]
+tests/test_reproduce_canonical.py::test_tost[METAFlux] PASSED            [ 90%]
+tests/test_reproduce_canonical.py::test_tost[scCellFie] PASSED           [ 92%]
+tests/test_reproduce_canonical.py::test_tost[MEBOCOST] PASSED            [ 94%]
+tests/test_reproduce_canonical.py::test_tost[MGFEA] PASSED               [ 96%]
+tests/test_reproduce_canonical.py::test_tost[GAZE] PASSED                [ 98%]
+tests/test_reproduce_canonical.py::test_reference_baselines_pooled PASSED [100%]
+
+=============================== warnings summary ===============================
+tests/test_reproduce_canonical.py::test_section_level[Compass]
+tests/test_reproduce_canonical.py::test_section_level[scFEA]
+tests/test_reproduce_canonical.py::test_section_level[METAFlux]
+tests/test_reproduce_canonical.py::test_section_level[scCellFie]
+tests/test_reproduce_canonical.py::test_section_level[MEBOCOST]
+tests/test_reproduce_canonical.py::test_section_level[MGFEA]
+tests/test_reproduce_canonical.py::test_section_level[GAZE]
+  <SMB_ROOT>/SpatialMetabBench/.venv/lib/python3.11/site-packages/numpy/lib/_nanfunctions_impl.py:1593: RuntimeWarning: All-NaN slice encountered
+    return fnb._ureduce(a,
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: <JOB_WORKDIR>/pytest_venv_junit.xml -
+================== 54 passed, 7 warnings in 143.39s (0:02:23) ==================

@@ -1,0 +1,56 @@
+{
+  "title": "SpatialMetabBench: a benchmark of transcriptome-based spatial metabolite prediction against mass-spectrometry imaging",
+  "description": "<p>SpatialMetabBench packages the evaluation harness of a benchmark of seven transcriptome-based metabolic-inference tools (Compass, scFEA, METAFlux, scCellFie, MEBOCOST, MGFEA, GAZE) scored against spatial metabolomics (mass-spectrometry imaging) measured on the same or adjacent tissue sections. Users submit a spots x metabolites prediction matrix; the package scores it exactly as benchmark-v2.0 scored the seven tools (partial Spearman beyond tissue anatomy, Moran spectral randomisation null, DerSimonian-Laird pooling, P1 versus the best simple baseline, P2, random-gene-set percentiles, TOST equivalence) and places it next to the tools and simple baselines.</p><p>v0.2.0 adds true paired denominators and valid/attempted bootstrap-replicate counts, a worst-case rule for non-estimable bootstrap replicates and a variance-corrected (variogram-matched Gaussian random field) spatial null as a sensitivity mode. The example bundle (Godfrey et al. 2025, DESI-MSI + Visium; CC BY 4.0 derived data of CC0 source data) is attached to the GitHub release.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "0.2.0",
+  "keywords": [
+    "spatial transcriptomics",
+    "mass spectrometry imaging",
+    "spatial metabolomics",
+    "metabolism",
+    "benchmark",
+    "Visium",
+    "DESI-MSI",
+    "metabolic flux inference",
+    "Moran spectral randomisation",
+    "equivalence testing"
+  ],
+  "creators": [
+    {
+      "name": "<Surname1>, <Given names 1>",
+      "affiliation": "<Affiliation>",
+      "orcid": "0000-0000-0000-0000"
+    },
+    {
+      "name": "<Surname2>, <Given names 2>",
+      "affiliation": "<Affiliation>"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.7910/DVN/GZFCWC",
+      "relation": "isDerivedFrom",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1002/anie.202502028",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.1126/scisignal.aaz1482",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "https://github.com/FADHLyemen/SpatialMetabBench",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "PLACEHOLDER METADATA: creators, affiliations and ORCIDs must be edited by the authors before the Zenodo-archived release (see ZENODO_CHECKLIST.md). Add the manuscript DOI as a related identifier (relation 'isSupplementTo') once available."
+}

@@ -1,0 +1,12 @@
+pytest_venv.time:	User time (seconds): 230.96
+pytest_venv.time:	System time (seconds): 16.29
+pytest_venv.time:	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:11.27
+pytest_venv.time:	Maximum resident set size (kbytes): 1306512
+pytest_mkl.time:	User time (seconds): 89.51
+pytest_mkl.time:	System time (seconds): 3.89
+pytest_mkl.time:	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:35.51
+pytest_mkl.time:	Maximum resident set size (kbytes): 1199848
+tutorial.time:	User time (seconds): 201.19
+tutorial.time:	System time (seconds): 15.58
+tutorial.time:	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:40.62
+tutorial.time:	Maximum resident set size (kbytes): 1622996
