@@ -1,7 +1,10 @@
 # Changelog
 
 ## 0.2.0 — 2026-12-03
-Public release. Canonical statistics remain those of **benchmark-v2.0**; the exact-reproduction tests are unchanged and pass.
+Public release. Canonical statistics remain those of **benchmark-v2.0**; the exact-reproduction tests pass with the same
+comparisons and tolerances as in 0.1.0. One edit in `tests/test_reproduce_canonical.py::test_tost`: the canonical TOST column
+`n_metabolites` (the metabolite-universe size) is now compared against the renamed output column `n_metabolites_universe` (same
+values), and two assertions were added: `call_conditional` and `ci95_excludes_0` must equal the canonical table.
 Round-2 review statistics fixes (POST-HOC; benchmark statistics v3 and null v3):
 - **True paired denominators.** The TOST table reported `n_metabolites` = size of the fixed metabolite universe of the dataset
   cube (416 for Godfrey) for every method. It now reports `n_paired_metabolites` (metabolites with a finite pooled value for both

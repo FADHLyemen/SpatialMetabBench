@@ -12,7 +12,8 @@ for every cell
   against the claim: -inf for a lower percentile, +inf for an upper percentile). Under the worst-case rule a cell with more
   than 5% non-estimable replicates can never be declared equivalent.
 
-Helpers ``paired_n``, ``qbound``, ``cond_q`` and ``tost_call`` are copied from the benchmark's code/stats_v3/sv3_common.py.
+Helpers ``qbound``, ``cond_q`` and ``tost_call`` are copied from the benchmark's code/stats_v3/sv3_common.py; ``paired_n`` is
+adapted from it (only the delta-vs-comparator branch is kept, verbatim; the median_prho and P1 branches are not needed here).
 """
 import numpy as np, pandas as pd
 from ._harness import stats_v2 as SV
